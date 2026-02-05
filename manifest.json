@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "CODOO - Ultimate AI Coding Mentor",
+  "version": "3.0.0",
+  "description": "Your intelligent coding companion with progressive hints, focus mode, and smart timer",
+  "icons": {
+    "16": "icon16.png",
+    "48": "icon48.png",
+    "128": "icon128.png"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://leetcode.com/*",
+        "*://www.leetcode.com/*",
+        "*://codeforces.com/*",
+        "*://www.codeforces.com/*",
+        "*://codechef.com/*",
+        "*://www.codechef.com/*",
+        "*://geeksforgeeks.org/*",
+        "*://www.geeksforgeeks.org/*",
+        "*://hackerrank.com/*",
+        "*://www.hackerrank.com/*"
+      ],
+      "js": ["content.js"],
+      "css": ["style.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "permissions": [
+    "storage"
+  ],
+  "host_permissions": [
+    "*://leetcode.com/*",
+    "*://*.workers.dev/*"
+  ],
+  "action": {
+    "default_icon": {
+      "16": "icon16.png",
+      "48": "icon48.png",
+      "128": "icon128.png"
+    },
+    "default_title": "CODOO - AI Coding Mentor"
+  }
+}
